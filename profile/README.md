@@ -29,8 +29,3 @@
 ## Get started
 
 Sign up for [early access](https://relays.to/organizations/start). The first 1,000 emails every month are free.
-
-## Contact
-
-- Website: [relays.to](https://relays.to)
-- Email: [support@relays.to](mailto:support@relays.to)
