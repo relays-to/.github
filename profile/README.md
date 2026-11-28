@@ -22,10 +22,6 @@
 - **Sandboxes**: test credentials and a pre-verified sender domain from signup.
 - **EU hosting**: GDPR compliant, EU data sovereignty, no third-country transfer.
 
-## Open source
-
-- [relay](https://github.com/relays-to/relay) is our platform, licensed under AGPL-3.0.
-
 ## Get started
 
 Sign up for [early access](https://relays.to/organizations/start). The first 1,000 emails every month are free.
