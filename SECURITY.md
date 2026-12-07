@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Report security vulnerabilities privately to [support@relays.to](mailto:support@relays.to?subject=security+disclosure).
+Report security vulnerabilities privately to [support@relays.to](mailto:postmaster@relays.to?subject=security+disclosure).
 
 Do not open a public issue, pull request, or discussion for a suspected vulnerability.
 
